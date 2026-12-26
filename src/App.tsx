@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react';
-import { REPO, guards, outputs, stages, steps, templates, type TemplateId } from './content';
+import { ASK, REPO, guards, outputs, stages, steps, templates, type TemplateId } from './content';
 import logo from './img/logo.svg';
 
 const DASHES = ['M128 100v14', 'M128 149v17', 'M128 202v20'];
@@ -239,7 +239,8 @@ export function App() {
             <div>
               <h2 id="run-h" data-in>Run it on your laptop</h2>
               <p data-in>You need Docker or Podman, and about 16 GB of memory. One command creates the cluster and installs everything from Git. The same platform also runs on AWS.</p>
-              <a data-in className="button" href={REPO}>Get the code on GitHub</a>
+              <p data-in>The code is public to read, but it is not open source. Please ask me before you run it on your own system.</p>
+              <a data-in className="button" href={ASK}>Ask for permission</a>
             </div>
             <pre data-in tabIndex={0} aria-label="Commands to install Anchorlane"><code>{`git clone ${REPO}.git
 cd anchorlane
@@ -263,6 +264,7 @@ make down      # remove it again`}</code></pre>
             <a href={`${REPO}/tree/main/docs/adr`}>Design decisions</a>
             <a href={`${REPO}/blob/main/docs/metrics.md`}>Measurements</a>
             <a href={`${REPO}/blob/main/docs/roadmap.md`}>Roadmap</a>
+            <a href={`${REPO}#license`}>License</a>
           </nav>
           <p>Made by <a href="https://github.com/MohitSG96">Mohit</a></p>
         </div>

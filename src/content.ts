@@ -6,6 +6,7 @@ import pr from './img/pr.webp';
 import task from './img/task.webp';
 
 export const REPO = 'https://github.com/anchor-lane/anchorlane';
+export const ASK = `${REPO}/issues/new?template=permission-request.md`;
 
 export type TemplateId = 'nestjs' | 'express' | 'fastapi' | 'react' | 'library';
 

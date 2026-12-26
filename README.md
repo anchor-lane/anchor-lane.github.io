@@ -14,3 +14,7 @@ Every push to `main` is deployed to GitHub Pages by `.github/workflows/deploy.ym
 - Words, numbers and the preview's naming rules are in `src/content.ts`. The numbers come from
   [docs/metrics.md](https://github.com/anchor-lane/anchorlane/blob/main/docs/metrics.md); change them there first.
 - Screenshots are in `src/img/`, the demo video in `public/media/`.
+
+## License
+
+Not open source: ask for permission before you reuse this site or Anchorlane. See [LICENSE](LICENSE).

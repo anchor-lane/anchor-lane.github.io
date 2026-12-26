@@ -58,8 +58,9 @@ h2 { font-size: var(--head); line-height: 1; letter-spacing: -0.035em; text-wrap
 .hero { position: relative; overflow: hidden; background: var(--yellow); min-height: min(100svh, 1000px); display: flex; align-items: center; }
 .hero .wrap { position: relative; z-index: 1; width: 100%; padding-block: 120px 72px; }
 .hero h1 { max-width: 9em; }
-.hero p { font-size: var(--lead); line-height: 1.4; max-width: 23em; margin-block: 36px 32px; }
-.anchor { position: absolute; right: -13vw; top: 50%; width: min(62vw, 1180px); max-width: none; transform: translateY(-45%) rotate(-4deg); }
+.hero p { font-size: var(--lead); line-height: 1.4; max-width: min(23em, 46vw); margin-block: 36px 32px; }
+/* The ring starts below the header: the menu has the same colour as the anchor. */
+.anchor { position: absolute; right: -13vw; top: 40px; width: min(62vw, 1180px); max-width: none; transform: rotate(-4deg); }
 .js .shank { animation: drive 900ms var(--out) both; }
 .js .shank:nth-of-type(4) { animation-delay: 120ms; }
 .js .shank:nth-of-type(5) { animation-delay: 240ms; }
@@ -189,7 +190,7 @@ footer nav a, footer p a { padding-block: 8px; display: inline-block; }
   .bar nav a:not(.always) { display: none; }
   .hero { align-items: flex-start; min-height: 100svh; }
   .hero .wrap { padding-block: 116px 0; }
-  .hero p { margin-block: 22px 26px; }
+  .hero p { max-width: 23em; margin-block: 22px 26px; }
   .anchor { width: 118vw; right: -22vw; top: auto; bottom: -46vw; transform: rotate(-4deg); }
   .try .wrap { row-gap: 40px; }
   .try-form, .made { grid-column: 1 / -1; padding-left: 0; }
