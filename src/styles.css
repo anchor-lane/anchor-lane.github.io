@@ -170,8 +170,8 @@ footer nav a, footer p a { padding-block: 8px; display: inline-block; }
   .js [data-in] { opacity: 0; transform: translateY(28px); transition: opacity 600ms var(--out), transform 800ms var(--out); }
   .js .minutes[data-in] { opacity: 1; transform: none; }
   .js .minutes rect { transform: scaleY(0.12); transform-box: fill-box; transform-origin: bottom; transition: transform 700ms var(--out); }
-  .js .minutes.in rect { transform: none; }
-  .js [data-in].in { opacity: 1; transform: none; }
+  .js .minutes[data-seen] rect { transform: none; }
+  .js [data-in][data-seen] { opacity: 1; transform: none; }
   .js .frame[data-in] { transition-delay: 120ms; }
   .js .tile.ink { transition-delay: 90ms; }
   .js .tile.rose { transition-delay: 180ms; }

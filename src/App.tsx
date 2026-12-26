@@ -25,7 +25,8 @@ function useEntrances() {
     const seen = new IntersectionObserver(
       entries => entries.forEach(e => {
         if (!e.isIntersecting) return;
-        e.target.classList.add('in');
+        // An attribute, not a class: React rewrites className when a step becomes active.
+        e.target.setAttribute('data-seen', '');
         seen.unobserve(e.target);
       }),
       { rootMargin: '0px 0px -8% 0px' },
